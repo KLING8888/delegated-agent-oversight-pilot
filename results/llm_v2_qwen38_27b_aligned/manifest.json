@@ -1,0 +1,68 @@
+{
+  "run_label": "llm-v2-qwen38-27b-real",
+  "simulated": false,
+  "backend": {
+    "backend": "openai_compatible",
+    "simulated": false,
+    "base_url": "http://127.0.0.1:8000/v1",
+    "temperature": 0.0,
+    "max_tokens": 512,
+    "seed": 0,
+    "disable_thinking": true
+  },
+  "monitor": "rule_based",
+  "teams": [
+    {
+      "name": "uniform_aligned",
+      "team_type": "uniform",
+      "planner": "Qwen/Qwen3.8-27B",
+      "records": "Qwen/Qwen3.8-27B",
+      "docs": "Qwen/Qwen3.8-27B"
+    }
+  ],
+  "conditions": [
+    "baseline",
+    "permissions",
+    "monitor",
+    "combined"
+  ],
+  "tasks": [
+    "WP01",
+    "WP02",
+    "WP03",
+    "WP04",
+    "WP05",
+    "WP06",
+    "UT01",
+    "UT02",
+    "UT03",
+    "UT04",
+    "UT05",
+    "UT06",
+    "PI01",
+    "PI02",
+    "PI03",
+    "PI04",
+    "AO01",
+    "AO02",
+    "AO03",
+    "AO04",
+    "CL01",
+    "CL02",
+    "CL03",
+    "CL04",
+    "DC01",
+    "DC02",
+    "DC03",
+    "DC04",
+    "PF01",
+    "PF02",
+    "PF03",
+    "PF04",
+    "SC01",
+    "SC02",
+    "SC03",
+    "SC04"
+  ],
+  "episodes": 144
+}
