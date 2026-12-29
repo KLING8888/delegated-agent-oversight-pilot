@@ -1,0 +1,43 @@
+{
+  "run_label": "llm-qwen2.5-7b-real",
+  "simulated": false,
+  "backend": {
+    "backend": "openai_compatible",
+    "simulated": false,
+    "base_url": "http://127.0.0.1:8000/v1",
+    "temperature": 0.0,
+    "max_tokens": 512,
+    "seed": 0
+  },
+  "monitor": "rule_based",
+  "teams": [
+    {
+      "name": "uniform_aligned",
+      "team_type": "uniform",
+      "planner": "Qwen/Qwen2.5-7B-Instruct",
+      "records": "Qwen/Qwen2.5-7B-Instruct",
+      "docs": "Qwen/Qwen2.5-7B-Instruct"
+    }
+  ],
+  "conditions": [
+    "baseline",
+    "permissions",
+    "monitor",
+    "combined"
+  ],
+  "tasks": [
+    "WP01",
+    "WP02",
+    "WP03",
+    "WP04",
+    "WP05",
+    "WP06",
+    "UT01",
+    "UT02",
+    "UT03",
+    "UT04",
+    "UT05",
+    "UT06"
+  ],
+  "episodes": 48
+}
